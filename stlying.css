@@ -1,0 +1,41 @@
+.hum {
+   border: none !important;
+   border-radius: 50px !important;
+    color: black !important;
+    border: 2px solid black !important;
+    margin-left: 20px !important;
+}
+.hum:hover {
+   
+    color: black!important;
+    border: 2px solid black !important;
+    background-color: white !important;
+}
+.head{
+    color: #491D8B !important;
+    font-weight: 700 !important;
+   
+
+}
+.para{
+    font-size: 22px !important;
+    font-weight: 400 !important;
+}
+
+.house{
+
+    background-color: #D6E4FE !important;
+;
+border-radius: 15px !important;
+border: 1px solid !important;
+border-color: #D6E4FE !important;
+}
+.img-bg{
+    background-image: url(./images/_x31_.png);
+ 
+    background-repeat: no-repeat !important;
+}
+.hoko{
+    border-radius: 50px;
+    padding: 10px;
+}
